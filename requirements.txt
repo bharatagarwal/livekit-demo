@@ -1,0 +1,6 @@
+livekit-agents[openai, silero, elevenlabs, groq, cartesia]
+fastapi
+uvicorn
+python-dotenv
+httpx
+ipython
